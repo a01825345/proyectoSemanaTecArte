@@ -7,6 +7,9 @@ from funciones import triangulo, rectangulo, circulo
 # Se asigna el archivo (leído a través de pandas) a una variable.
 data = pd.read_csv("figuras.csv")
 
+# Mensaje de bienvenida.
+print("Procesando figuras ... \n")
+
 # Se crea un ciclo para evaluar cada fila del archivo.
 for index, row in data.iterrows():
 	# Según la figura se utilizará la función correspondiente.
